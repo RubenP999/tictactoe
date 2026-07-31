@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="assets/logow.png" alt="Mi Logo" />
+        </div>
+        <nav>
+            <a href="https://soyruben.me" target="_blank" rel="noopener noreferrer">Portafolio</a>
+        </nav>
+    </header>
+
+    <main id="content">
+        <section class="intro">
+            <h1>Tic Tac Toe</h1>
+            <p>Un juego sencillo de tres en raya hecho con HTML, CSS y JavaScript Vanilla para practicar eventos del DOM y lógica del juego.</p>
+        </section>
+
+        <div id="gameCont">
+            <h2 id="statusText">Turno de X</h2>
+
+            <div id="cellCont">
+                <div cellIndex="0" class="cell"></div>
+                <div cellIndex="1" class="cell"></div>
+                <div cellIndex="2" class="cell"></div>
+                <div cellIndex="3" class="cell"></div>
+                <div cellIndex="4" class="cell"></div>
+                <div cellIndex="5" class="cell"></div>
+                <div cellIndex="6" class="cell"></div>
+                <div cellIndex="7" class="cell"></div>
+                <div cellIndex="8" class="cell"></div>
+            </div>
+
+            <button id="restart">Reiniciar</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Proyecto Tic Tac Toe</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

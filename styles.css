@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+
+.logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+header nav a {
+  color: #222;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+main#content {
+  flex: 1;
+  max-width: 600px;
+  width: 90%;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.intro h1 {
+  font-family: Arial, sans-serif;
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.intro p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+#gameCont {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+#statusText {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1.2rem;
+  color: #333;
+}
+
+#cellCont {
+  display: grid;
+  grid-template-columns: repeat(3, 110px);
+  width: 330px;
+  margin: 0 auto;
+  gap: 0;
+}
+
+.cell {
+  width: 110px;
+  height: 110px;
+  border: 2px solid #222;
+  font-size: 65px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #fff;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+.cell:hover {
+  background-color: #f0f0f0;
+}
+
+#restart {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+  padding: 0.7rem 1.8rem;
+  background-color: #222;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-top: 2rem;
+  transition: transform 0.1s ease, background-color 0.2s;
+}
+
+#restart:hover {
+  background-color: #444;
+  transform: scale(1.05);
+}
+
+#restart:active {
+  transform: scale(0.98);
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #e5e5e5;
+  color: #666;
+  font-size: 0.85rem;
+  border-top: 1px solid #ccc;
+}
